@@ -52,11 +52,11 @@ Then open `/truss` in your local app. Outside a Laravel app, `brew install alber
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- Dec 2, 2026 · [What Laravel Rust means for a PHP developer](https://albertoarena.it/posts/what-laravel-rust-means-for-a-php-developer/)
 - Nov 19, 2026 · [What I learned at LaravelDay 2026](https://albertoarena.it/posts/what-i-learned-at-laravelday-2026/)
 - Nov 16, 2026 · [Passing tests do not make an AI-built app safe](https://albertoarena.it/posts/passing-tests-do-not-make-an-ai-built-app-safe/)
 - Nov 9, 2026 · [My Claude Code Output Style Needed Tests](https://albertoarena.it/posts/my-claude-code-output-style-needed-tests/)
-- Oct 27, 2026 · [I could not find music for my mood, so I built an app](https://albertoarena.it/posts/i-could-not-find-music-for-my-mood-so-i-built-an-app/)
-- Oct 23, 2026 · [A job offer came from a recruiter who passed away years ago](https://albertoarena.it/posts/a-job-offer-came-from-a-recruiter-who-passed-away-years-ago/)<!-- BLOG-POST-LIST:END -->
+- Oct 27, 2026 · [I could not find music for my mood, so I built an app](https://albertoarena.it/posts/i-could-not-find-music-for-my-mood-so-i-built-an-app/)<!-- BLOG-POST-LIST:END -->
 
 [Read all posts on my blog](https://albertoarena.it/?utm_source=github&utm_medium=profile&utm_campaign=bio&utm_content=posts) · [RSS](https://albertoarena.it/rss.xml)
 
