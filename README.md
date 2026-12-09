@@ -52,11 +52,11 @@ Then open `/truss` in your local app. Outside a Laravel app, `brew install alber
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- Dec 9, 2026 · [The Rust I thought I understood](https://albertoarena.it/posts/the-rust-i-thought-i-understood/)
 - Dec 7, 2026 · [Five questions Rust asks that PHP never did](https://albertoarena.it/posts/five-questions-rust-asks-that-php-never-did/)
 - Dec 2, 2026 · [What Laravel Rust means for a PHP developer](https://albertoarena.it/posts/what-laravel-rust-means-for-a-php-developer/)
 - Nov 19, 2026 · [What I learned at LaravelDay 2026](https://albertoarena.it/posts/what-i-learned-at-laravelday-2026/)
-- Nov 16, 2026 · [Passing tests do not make an AI-built app safe](https://albertoarena.it/posts/passing-tests-do-not-make-an-ai-built-app-safe/)
-- Nov 9, 2026 · [My Claude Code Output Style Needed Tests](https://albertoarena.it/posts/my-claude-code-output-style-needed-tests/)<!-- BLOG-POST-LIST:END -->
+- Nov 16, 2026 · [Passing tests do not make an AI-built app safe](https://albertoarena.it/posts/passing-tests-do-not-make-an-ai-built-app-safe/)<!-- BLOG-POST-LIST:END -->
 
 [Read all posts on my blog](https://albertoarena.it/?utm_source=github&utm_medium=profile&utm_campaign=bio&utm_content=posts) · [RSS](https://albertoarena.it/rss.xml)
 
